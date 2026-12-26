@@ -1,4 +1,4 @@
-# ⚡ ARKEIN — Engineering Portfolio & Neural Interface
+# ⚡ ARKEIN — Engineering Portfolio
 
 <div align="center">
 
@@ -6,14 +6,13 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![GSAP](https://img.shields.io/badge/GSAP-3.15-88CE02?style=for-the-badge&logo=greensock&logoColor=white)](https://greensock.com/gsap/)
-[![Lighthouse](https://img.shields.io/badge/Lighthouse-100%2F100-success?style=for-the-badge&logo=lighthouse&logoColor=white)](https://pagespeed.web.dev/)
 
 <p align="center">
-  <strong>Personal Software Engineering Portfolio & Interactive Telemetry Console</strong><br>
-  Dirancang dengan presisi visual <em>Aurora Glassmorphism</em>, simulasi fisika 60 FPS, dan arsitektur web modern berkinerja tinggi.
+  <strong>Portofolio Software Engineer — Sistem Operasional Bisnis Multi-Cabang</strong><br>
+  POS offline-first, dispatch logistik, dan pembayaran, dirancang dengan estetika <em>Aurora Glassmorphism</em> dan arsitektur web modern.
 </p>
 
-[✨ Live Preview](#) • [🛠️ Tech Stack](#-arsitektur--tech-stack) • [📂 Struktur Proyek](#-struktur-direktori) • [⚡ Performa](#-metrik--performa) • [👤 Tentang Pengembang](#-tentang-pengembang)
+[🛠️ Tech Stack](#-arsitektur--tech-stack) • [📂 Struktur Proyek](#-struktur-direktori) • [👤 Tentang Pengembang](#-tentang-pengembang)
 
 </div>
 
@@ -21,9 +20,9 @@
 
 ## 🌟 Tentang Arkein
 
-**Arkein** adalah portofolio rekayasa perangkat lunak interaktif milik **Arkana Ravenno** (`@ArkanaRavenno`). Dibangun di atas **Astro 5** dan **Tailwind CSS v4**, platform ini menggabungkan prinsip estetika visual mutakhir (*Cybernetic Glassmorphism & Arctic Eclipse*) dengan performa komputasi murni (*Zero-Bloat Island Architecture*).
+**Arkein** adalah portofolio rekayasa perangkat lunak milik **Arkana Ravenno** (`@ArkanaRavenno`), software engineer yang membangun dan mengoperasikan sistem bisnis nyata untuk operasional multi-cabang: POS offline-first, dispatch logistik, dan pembayaran.
 
-Portofolio ini bukan sekadar halaman statis biasa, melainkan antarmuka telemetri interaktif yang menampilkan kapabilitas rekayasa sistem, simulasi konsol cerdas, serta pembuktian performa tinggi pada setiap interaksi.
+Dibangun di atas **Astro 5** dan **Tailwind CSS v4** dengan prinsip *Aurora Glassmorphism & Arctic Eclipse* dan *Island Architecture* — halaman statis yang ringan dengan interaksi kinetik di sisi klien. Studi kasus proyek internal ditampilkan secara anonim dengan detail yang disamarkan.
 
 ---
 
@@ -31,27 +30,28 @@ Portofolio ini bukan sekadar halaman statis biasa, melainkan antarmuka telemetri
 
 | Modul | Deskripsi & Sorotan Teknis |
 |---|---|
-| **00. Developer Console Telemetry** | Interactive HUD Console di Hero section dengan gelombang neural matematis real-time SVG, status haptik probe, dan telemetry bar. |
-| **01. Biography & Vitals** | Kisah latar belakang, filosofi belajar berkelanjutan (*continuous learner*), dan kartu persona interaktif. |
-| **02. Engineering Philosophy** | Prinsip rekayasa: *Deterministic Over Guesswork*, *Verifiable Metrics*, dan *Aesthetic Craftsmanship*. |
-| **03. Neural Simulation Lab** | Konsol simulasi interaktif yang mendemonstrasikan eksekusi skenario Enterprise RAG, Audit Keamanan Kode AST, dan Multi-Agent DAG. |
-| **04. Featured Projects** | Kartu studi kasus rekayasa interaktif dengan integrasi metrik dan live rolling counters. |
-| **05. Capabilities Bento Matrix** | Matriks kemampuan full-stack (Frontend, Backend & Data, serta Engineering Standards) dengan drawer simulasi terminal interaktif. |
-| **06. Quantum Contact Dock** | Saluran komunikasi cybernetic dengan status sinyal dinamis untuk GitHub, Email, dan Instagram. |
+| **00. Developer Console** | HUD interaktif di Hero dengan waveform SVG real-time dan telemetry bar. |
+| **01. Biography & Vitals** | Latar belakang, peran saat ini, dan kartu persona interaktif. |
+| **02. Engineering Philosophy** | Siklus rekayasa: audit & spesifikasi, arsitektur & implementasi, QA & verifikasi, operasional & iterasi. |
+| **03. Featured Projects** | Studi kasus: Sistem POS Multi-Cabang dan Sistem Dispatch Logistik (anonim), Moonolith Cloth Store, dan Arkein; Festika di bagian arsip. |
+| **04. Capabilities Bento Matrix** | Matriks kemampuan (Frontend, Backend & Data, Engineering Standards) dengan drawer terminal interaktif. |
+| **05. Contact Dock** | Kanal komunikasi: WhatsApp, Instagram, dan GitHub. |
 
 ---
 
 ## 🛠️ Arsitektur & Tech Stack
 
-- **Core Framework:** [Astro 5](https://astro.build/) — Island architecture untuk payload client minimal dan waktu muat instan.
-- **Styling Engine:** [Tailwind CSS v4](https://tailwindcss.com/) — Engine performa tinggi berbasis CSS variabel generasi baru (`@tailwindcss/vite`).
-- **Motion & Physics:** [GSAP 3.15](https://greensock.com/gsap/) — ScrollTrigger, 3D kinetic tilt, timelines multi-step, dan hacker scramble text decryption.
-- **Bahasa & Validasi:** [TypeScript 5.9](https://www.typescriptlang.org/) — Type safety penuh pada skenario simulasi dan data proyek.
+- **Core Framework:** [Astro 5](https://astro.build/) — Island architecture untuk payload client minimal.
+- **Styling Engine:** [Tailwind CSS v4](https://tailwindcss.com/) — berbasis CSS variabel generasi baru (`@tailwindcss/vite`).
+- **Motion:** [GSAP 3.15](https://greensock.com/gsap/) — ScrollTrigger, kinetic tilt, dan animasi yang menghormati `prefers-reduced-motion`.
+- **Bahasa:** [TypeScript 5.9](https://www.typescriptlang.org/) — type safety pada data proyek dan komponen.
 - **Palet Warna "Arctic Eclipse":**
   - Void Deep Space: `#020408` / `#050914`
   - Arctic Cobalt: `#38bdf8`
   - Sky Frost: `#60a5fa`
   - Pure Platinum: `#f8fafc`
+
+Stack yang ditampilkan di portofolio (pekerjaan produksi): Next.js 16, React 19, TypeScript, Tailwind v4, Dexie (offline-first PWA), Prisma, PostgreSQL, Node.js, REST API, Xendit, WhatsApp API, MapLibre GL, Docker/Coolify, Laravel 12, Vue 3, Midtrans Snap, dan Vitest.
 
 ---
 
@@ -59,22 +59,20 @@ Portofolio ini bukan sekadar halaman statis biasa, melainkan antarmuka telemetri
 
 ```text
 Arkein/
-├── public/                 # Aset statis publik (logo, icons, audio)
+├── public/                 # Aset statis publik (logo, icons)
 │   └── assets/
 ├── src/
 │   ├── components/         # Komponen arsitektur Astro modular
 │   │   ├── AboutMe.astro            # Bagian biografi & kartu profil
 │   │   ├── CapabilitiesBento.astro  # Matriks stack & terminal drawers
-│   │   ├── CaseStudies.astro        # Kartu proyek terkoneksi GitHub
-│   │   ├── ContactFooter.astro      # Terminal kontak & footer dock
-│   │   ├── Hero.astro               # Developer console & neural waveform
+│   │   ├── CaseStudies.astro        # Studi kasus proyek & arsip
+│   │   ├── ContactFooter.astro      # Kanal kontak & footer dock
+│   │   ├── Hero.astro               # Developer console & waveform
 │   │   ├── Navigation.astro         # Floating glass navigation bar
-│   │   ├── NeuralLab.astro          # Interactive simulation playground
-│   │   └── Philosophy.astro         # Prinsip rekayasa & standar kode
-│   ├── data/               # Model data & skenario terisolasi
-│   │   ├── projects.ts              # Data repositori & metrik proyek
-│   │   └── scenarios.ts             # Skenario simulasi Neural Lab
-│   ├── layouts/            # Layout utama & engine inisialisasi GSAP
+│   │   └── Philosophy.astro         # Siklus & prinsip rekayasa
+│   ├── data/               # Data statis terstruktur
+│   │   └── projects.ts              # Data studi kasus proyek
+│   ├── layouts/            # Layout utama & engine animasi GSAP
 │   │   └── Layout.astro             # Global layout, glass shaders & tilt
 │   ├── pages/              # Routing Astro
 │   │   └── index.astro              # Halaman beranda utama
@@ -87,18 +85,22 @@ Arkein/
 
 ---
 
-## ⚡ Metrik & Performa
+## ⚙️ Pengembangan Lokal
 
-- **Lighthouse Performance:** `100 / 100`
-- **First Contentful Paint (FCP):** `< 0.4s`
-- **Cumulative Layout Shift (CLS):** `0.00`
-- **Frame Rate Animasi:** `60 FPS Locked`
+```bash
+npm install
+npm run dev     # dev server
+npm run build   # build produksi ke dist/
+npx astro check # type check
+```
+
+Klaim performa di portofolio ini ditulis secara kualitatif; angka hanya dicantumkan bila hasil pengukuran terbaru mendukungnya.
 
 ---
 
 ## 👤 Tentang Pengembang
 
-Dibuat dengan dedikasi tinggi oleh **Arkana Ravenno** (*Arkein*).
+**Arkana Ravenno** (*Arkein*) — software engineer berbasis di Mojokerto, Jawa Timur, Indonesia.
 
 - **GitHub:** [@ArkanaRavenno](https://github.com/ArkanaRavenno)
 - **Instagram:** [@ark.rvnn](https://instagram.com/ark.rvnn)

@@ -4,7 +4,7 @@
 <section id="stack" class="space-y-8 scroll-mt-24">
   <div class="space-y-3" data-reveal>
     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-badge text-xs font-mono text-arctic-cobalt">
-      <span>05 / ENGINEERING CAPABILITIES MATRIX</span>
+      <span>04 / ENGINEERING CAPABILITIES MATRIX</span>
     </div>
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
       <div>
@@ -12,12 +12,12 @@
           Production Stack & <span class="text-arctic-cobalt">Capabilities</span>
         </h2>
         <p class="text-slate-400 text-sm max-w-xl mt-2 leading-relaxed">
-          Arsitektur dan toolkit rekayasa yang terbukti diterapkan pada proyek GitHub nyata: dari performa antarmuka web modern hingga manajemen rute dan database relasional.
+          Stack yang dipakai pada sistem produksi dan proyek nyata: antarmuka offline-first, backend dan data, pembayaran, hingga standar kualitas rekayasa.
         </p>
       </div>
       <div class="hidden sm:flex items-center gap-2 font-mono text-xs text-slate-400">
         <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-        <span>VERIFIED STACK ECOSYSTEM</span>
+        <span>PRODUCTION STACK</span>
       </div>
     </div>
   </div>
@@ -49,7 +49,7 @@
       
       <!-- Kinetic Tech Chips -->
       <div class="flex flex-wrap gap-1.5 pt-1 relative z-10 bento-chips-container">
-        {["Astro", "Next.js 14", "React 18", "Tailwind CSS", "GSAP Physics", "TypeScript", "Responsive UI"].map(chip => (
+        {["Next.js 16", "React 19", "Astro 5", "Tailwind v4", "GSAP", "TypeScript", "PWA / Offline-First"].map(chip => (
           <span class="kinetic-chip px-2.5 py-1 rounded-lg bg-void-950/80 border border-white/5 text-[11px] font-mono text-slate-300 hover:border-arctic-cobalt/60 hover:text-white transition-all cursor-pointer">
             {chip}
           </span>
@@ -59,11 +59,11 @@
       <!-- Live Terminal Drawer Preview with Pulse Cursor -->
       <div class="pt-3 border-t border-white/5 font-mono text-[11px] space-y-1 bg-void-950/60 p-2.5 rounded-xl border border-white/5 group-hover:border-arctic-cobalt/40 transition-all bento-terminal-drawer relative z-10">
         <div class="text-slate-400 flex items-center justify-between">
-          <span>$ astro build &amp;&amp; vite optimize</span>
+          <span>$ npm run build</span>
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
         </div>
         <div class="text-arctic-cobalt font-semibold flex items-center gap-1">
-          <span>&gt; 60 FPS motion &bull; Zero frame drop</span>
+          <span>&gt; Build lolos &bull; siap diverifikasi</span>
           <span class="inline-block w-1.5 h-3 bg-arctic-cobalt/80 animate-pulse"></span>
         </div>
       </div>
@@ -95,7 +95,7 @@
       
       <!-- Kinetic Tech Chips -->
       <div class="flex flex-wrap gap-1.5 pt-1 relative z-10 bento-chips-container">
-        {["Node.js", "Prisma ORM", "PostgreSQL", "App Router", "Distance Matrix", "REST APIs", "MapLibre GL"].map(chip => (
+        {["Node.js", "Prisma", "PostgreSQL", "REST API", "Xendit", "WhatsApp API", "MapLibre GL", "Docker / Coolify"].map(chip => (
           <span class="kinetic-chip px-2.5 py-1 rounded-lg bg-void-950/80 border border-white/5 text-[11px] font-mono text-slate-300 hover:border-sky-frost/60 hover:text-white transition-all cursor-pointer">
             {chip}
           </span>
@@ -105,11 +105,11 @@
       <!-- Live Terminal Drawer Preview with Pulse Cursor -->
       <div class="pt-3 border-t border-white/5 font-mono text-[11px] space-y-1 bg-void-950/60 p-2.5 rounded-xl border border-white/5 group-hover:border-sky-frost/40 transition-all bento-terminal-drawer relative z-10">
         <div class="text-slate-400 flex items-center justify-between">
-          <span>$ npx prisma db push &amp;&amp; tsx seed.ts</span>
+          <span>$ npx prisma migrate deploy</span>
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
         </div>
         <div class="text-sky-frost font-semibold flex items-center gap-1">
-          <span>&gt; Schema synced: East Java Hubs active</span>
+          <span>&gt; Migrasi diterapkan dengan aman</span>
           <span class="inline-block w-1.5 h-3 bg-sky-frost/80 animate-pulse"></span>
         </div>
       </div>
@@ -141,7 +141,7 @@
       
       <!-- Kinetic Tech Chips -->
       <div class="flex flex-wrap gap-1.5 pt-1 relative z-10 bento-chips-container">
-        {["Git / GitHub", "Vitest", "Type-Safety", "Clean Architecture", "PostCSS", "Tailwind v4", "Docs-as-Code"].map(chip => (
+        {["Vitest", "Type-Safety", "Audit Kode & QA", "Docs-as-Code", "RBAC / PIN Server-Side", "Idempotency Webhook", "Git / GitHub"].map(chip => (
           <span class="kinetic-chip px-2.5 py-1 rounded-lg bg-void-950/80 border border-white/5 text-[11px] font-mono text-slate-300 hover:border-pure-platinum/60 hover:text-white transition-all cursor-pointer">
             {chip}
           </span>
@@ -155,7 +155,7 @@
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
         </div>
         <div class="text-pure-platinum font-semibold flex items-center gap-1">
-          <span>&gt; Tests passing: 100% type-safe verified</span>
+          <span>&gt; Typecheck & test dijalankan, bukan diasumsikan</span>
           <span class="inline-block w-1.5 h-3 bg-pure-platinum/80 animate-pulse"></span>
         </div>
       </div>

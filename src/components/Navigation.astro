@@ -1,7 +1,5 @@
 ---
-// Navigation dock with Arctic Eclipse Aurora Glass styling & multi-page support
-const currentPath = Astro.url.pathname;
-const isPlayground = currentPath === '/playground' || currentPath === '/playground/';
+// Navigation dock with Arctic Eclipse Aurora Glass styling
 ---
 <header class="fixed top-5 inset-x-0 z-50 flex justify-center px-4">
   <nav class="glass-panel px-5 md:px-6 py-2.5 rounded-full flex items-center justify-between gap-4 md:gap-8 max-w-5xl w-full border border-white/10 shadow-2xl whitespace-nowrap">
@@ -15,16 +13,8 @@ const isPlayground = currentPath === '/playground' || currentPath === '/playgrou
     <div class="hidden md:flex items-center gap-3.5 lg:gap-5 font-mono text-xs text-slate-300 whitespace-nowrap">
       <a href="/#about" class="hover:text-arctic-cobalt transition-colors whitespace-nowrap">01. ABOUT</a>
       <a href="/#philosophy" class="hover:text-arctic-cobalt transition-colors whitespace-nowrap">02. PHILOSOPHY</a>
-      <a 
-        href="/playground" 
-        class={`transition-colors flex items-center gap-1.5 whitespace-nowrap ${isPlayground ? 'text-white font-bold px-2.5 py-0.5 rounded-full bg-arctic-cobalt/20 border border-arctic-cobalt/40' : 'text-arctic-cobalt hover:text-white'}`}
-        title="Buka Halaman AI Playground Mandiri"
-      >
-        <span class="w-1.5 h-1.5 rounded-full bg-arctic-cobalt animate-pulse shrink-0"></span>
-        <span class="whitespace-nowrap">03. AI PLAYGROUND</span>
-      </a>
-      <a href="/#case-studies" class="hover:text-arctic-cobalt transition-colors whitespace-nowrap">04. PROJECTS</a>
-      <a href="/#stack" class="hover:text-arctic-cobalt transition-colors whitespace-nowrap">05. STACK</a>
+      <a href="/#case-studies" class="hover:text-arctic-cobalt transition-colors whitespace-nowrap">03. PROJECTS</a>
+      <a href="/#stack" class="hover:text-arctic-cobalt transition-colors whitespace-nowrap">04. STACK</a>
     </div>
 
     <div class="flex items-center gap-3 shrink-0 whitespace-nowrap">

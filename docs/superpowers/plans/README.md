@@ -19,3 +19,5 @@ Harus merujuk ke spec dengan slug yang sama di `docs/superpowers/specs/`.
 - **File manifest per task** — file mana yang akan disentuh
 - **Validation step per task** — command atau kriteria yang membuktikan task selesai
 - **User approval checkpoint** — plan harus di-approve user sebelum eksekusi dimulai
+
+> Dokumen historis sebelum update isi Desember 2026 telah dihapus karena tidak lagi mencerminkan isi dan fitur situs saat ini; riwayatnya tetap ada di git history.

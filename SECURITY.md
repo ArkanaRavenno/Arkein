@@ -30,4 +30,4 @@ npm run security:fs        # trivy fs — deps/secret/misconfig
 ## 6. Pre-Deploy Checklist
 - [ ] lint + build clean (`npm run build`)
 - [ ] No secret diffs (gitleaks); no `.env*` staged
-- [ ] Responsive layout & simulator verified
+- [ ] Responsive layout verified (desktop & mobile)

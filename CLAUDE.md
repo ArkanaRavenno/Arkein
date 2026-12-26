@@ -1,6 +1,6 @@
 # Arkein
 
-> Website portofolio personal bereputasi tinggi untuk Full-Stack AI Engineer & System Architect. Stack: Astro 5 + Tailwind CSS v4 + TypeScript. Status: Development.
+> Website portofolio personal Arkana Ravenno, software engineer sistem operasional bisnis multi-cabang (POS offline-first, logistik, pembayaran). Stack: Astro 5 + Tailwind CSS v4 + TypeScript. Status: Development, belum deploy.
 
 **Spec lengkap:** `docs/superpowers/specs/`
 **Sprint plans:** `docs/superpowers/plans/`
@@ -80,7 +80,7 @@ Format: `<tipe>(scope): ringkasan`. Tipe: `feat | fix | docs | chore | refactor 
 ```
 src/
 ├── components/    # Komponen Astro & UI presentasional
-├── data/          # Data statis terstruktur (projects.ts, scenarios.ts)
+├── data/          # Data statis terstruktur (projects.ts)
 ├── layouts/       # Template layout halaman
 ├── pages/         # Route halaman Astro (index.astro, dll.)
 └── styles/        # Global CSS & Tailwind v4 @theme tokens
@@ -94,25 +94,25 @@ src/
 |---|---|---|
 | Sprint 00 | Setup & Infrastructure Scaffolding | Completed |
 | Sprint 01 | Core Design System & Layout (Aurora Glassmorphism) | Completed |
-| Sprint 02 | Interactive Neural Lab Playground (Vanilla JS Native) | Completed |
+| Sprint 02 | Interactive Console & Telemetry (Vanilla JS Native) | Completed |
 | Sprint 03 | Case Studies & Capabilities Bento Matrix | Completed |
 | Sprint 04 | Native Aurora Glow & Staggered Scroll Reveal Animations | Completed |
+| Update Isi 2026-12 | Profil software engineer, studi kasus anonim, hapus fitur AI, Festika jadi arsip | Completed (belum commit/deploy) |
 
 ---
 
 ## Fitur yang Sudah Dibangun
 - **Native Aurora Scroll Reveal Engine:** Singleton `IntersectionObserver` client-side tanpa dependensi runtime eksternal, memicu transisi GPU-accelerated halus (elevation lift `translate3d(0, 26px, 0)` -> `0`).
-- **Aurora Shimmer Edge Beam:** Keyframe `@keyframes auroraBorderBeam` menyapu frame panel kaca (Neural Lab, Hero, dan Contact) saat masuk ke dalam viewport.
+- **Aurora Shimmer Edge Beam:** Keyframe `@keyframes auroraBorderBeam` menyapu frame panel kaca (Hero dan Contact) saat masuk ke dalam viewport.
 - **Staggered Card Cascade:** Efek reveal bertingkat (stagger delay 100-120ms) pada kartu Philosophy 4-phase, Bento Grid 3-pillar, dan studi kasus.
 - **Accessibility & Motion Gate:** Dukungan penuh `prefers-reduced-motion: reduce` untuk menonaktifkan transisi bagi pengguna dengan preferensi minim gerakan.
 - **Aurora Mesh Background Engine:** Fluid ambient gradient blobs (`auroraFlow1`, `auroraFlow2`, `auroraFlow3`) dengan fallback `prefers-reduced-motion`.
 - **Arctic Eclipse Design Tokens:** Void 950/900/850, Arctic Cobalt `#60A5FA`, Sky Frost `#38BDF8`, Pure Platinum `#E2E8F0` dengan WCAG AAA contrast.
-- **Glassmorphic Navigation Dock:** Floating header dengan real-time availability badge dan quick navigation links.
-- **Hero & Philosophy Scrollytelling:** Metrics telemetry bar + 4-phase engineering lifecycle.
-- **Interactive Neural Lab Playground:** Vanilla JS Native simulator dengan scenario selector (Enterprise RAG, Code Security, Multi-Agent DAG), real-time reasoning trace, dynamic latency/token counter, dan terminal control.
-- **Production Case Studies:** Deep-dive cards untuk Aegis, Synapse RAG, dan EdgeQuant dengan challenge, architecture, dan measured metrics.
-- **Capabilities Bento Matrix:** 3 pilar kapabilitas (AI & LLM Frameworks, Backend & Inference, Modern Frontend UI/UX).
-- **Contact & Collaboration Gateway:** Interactive inquiry actions dengan GitHub profile link berstandar `rel="noopener noreferrer"`.
+- **Glassmorphic Navigation Dock:** Floating header dengan quick navigation links (About, Philosophy, Projects, Stack, Contact).
+- **Hero & Philosophy Scrollytelling:** Telemetry bar + 4-phase engineering lifecycle (Audit, Build, Verify, Operate).
+- **Production Case Studies:** Kartu studi kasus Sistem POS Multi-Cabang dan Sistem Dispatch Logistik (proyek internal anonim, tanpa tautan repo), Moonolith Cloth Store, Arkein, plus Festika di bagian Arsip & Kompetisi. Klaim dampak kualitatif, tanpa angka yang belum terukur.
+- **Capabilities Bento Matrix:** 3 pilar kapabilitas (Modern Frontend & Motion: Next.js 16/React 19/Astro 5/Tailwind v4; Backend & Data: Node.js/Prisma/PostgreSQL/Xendit/WhatsApp API/MapLibre GL/Docker-Coolify; Engineering Standards: Vitest/audit-QA/Docs-as-Code/RBAC-PIN/idempotency webhook).
+- **Contact Dock:** Kanal komunikasi WhatsApp, Instagram, GitHub dengan `rel="noopener noreferrer"`. Portofolio profesional saja, tanpa ajakan kerja.
 
 
 ---
@@ -131,6 +131,15 @@ npm run build
 ```
 
 ---
+
+## Keputusan Isi (26 Desember 2026)
+
+- Jangan sebut nama perusahaan/proyek internal, nama cabang, angka internal, atau tautan repo private di mana pun di repo publik ini. Studi kasus internal anonim: "Sistem POS Multi-Cabang" dan "Sistem Dispatch Logistik", ditandai proyek internal/detail disamarkan.
+- Portofolio profesional saja: tanpa ajakan kerja atau kolaborasi.
+- Fitur AI sudah dihapus seluruhnya; jangan tambahkan kembali tanpa keputusan baru pemilik.
+- Belum deploy: jangan tambah URL live karangan; tautan placeholder pratinjau live sudah dilepas.
+- Klaim metrik hanya bila terukur; selebihnya kualitatif.
+- Istilah layar customer selalu "Layar Customer"/"Portable Monitor Customer".
 
 ## Yang TIDAK Boleh Dilakukan
 - Jangan gunakan library runtime JS berat jika cukup dengan Vanilla JS Native.

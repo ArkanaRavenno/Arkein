@@ -295,13 +295,13 @@ body {
   }
 }
 
-.neural-wave-path {
+.hero-wave-path {
   will-change: d;
   transition: stroke 0.3s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .neural-wave-path {
+  .hero-wave-path {
     animation: none;
   }
   .hud-bracket {
@@ -695,21 +695,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* 4. Neural Lab: Cybernetic Command Center Surge */
-#neural-lab .glass-panel {
-  transition: border-color 0.4s ease,
-              box-shadow 0.45s ease,
-              background 0.4s ease;
-}
-
-#neural-lab .glass-panel:hover {
-  border-color: rgba(56, 189, 248, 0.85);
-  box-shadow: 0 32px 64px -15px rgba(0, 0, 0, 0.88), 
-              0 0 55px rgba(56, 189, 248, 0.38),
-              inset 0 0 25px rgba(56, 189, 248, 0.12);
-}
-
-/* 5. Contact Section: Exclusively Features Interactive 3D Perspective Tilt */
+/* 4. Contact Section: Exclusively Features Interactive 3D Perspective Tilt */
 #contact .glass-panel {
   transform-style: preserve-3d;
   transition: border-color 0.4s ease,

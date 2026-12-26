@@ -8,12 +8,12 @@ interface Props {
 }
 
 const {
-  title = "Arkein — Full-Stack AI Engineer & System Architect",
-  description = "Architecting Autonomous AI Systems, High-Throughput Inference Engines, and Interactive Web Applications."
+  title = "Arkana Ravenno (Arkein) — Software Engineer",
+  description = "Portofolio Arkana Ravenno, software engineer yang membangun sistem operasional bisnis multi-cabang: POS offline-first, logistik, dan pembayaran."
 } = Astro.props;
 ---
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -239,14 +239,13 @@ const {
           });
         });
 
-        // 4. Case Studies: 3D Horizon Unfold + Dynamic Circuit Drawing + Rolling Counters
+        // 4. Case Studies: 3D Horizon Unfold + Dynamic Circuit Drawing
         document.querySelectorAll('.case-study-card').forEach((card) => {
           card.dataset.handledReveal = 'true';
           const beam = ensureLaserBeam(card);
           const circuitWire1 = card.querySelector('.circuit-wire');
           const circuitWire2 = card.querySelector('.circuit-wire-2');
           const circuitNodes = card.querySelectorAll('.circuit-node');
-          const counterEl = card.querySelector('.impact-counter');
 
           const tl = gsap.timeline({
             scrollTrigger: {
@@ -315,105 +314,11 @@ const {
             );
           }
 
-          // Live Impact Metric Counter Roll
-          if (counterEl) {
-            const targetStr = counterEl.getAttribute('data-target-num') || '0';
-            const suffix = counterEl.getAttribute('data-suffix') || '';
-            const targetVal = parseFloat(targetStr);
-            const isNegative = targetStr.startsWith('-');
-            const countObj = { val: 0 };
 
-            tl.to(countObj, {
-              val: targetVal,
-              duration: 1.15,
-              ease: 'power2.out',
-              onUpdate: () => {
-                let formatted = targetStr.includes('.') ? countObj.val.toFixed(1) : Math.round(countObj.val);
-                if (isNegative && formatted > 0) formatted = '-' + formatted;
-                counterEl.textContent = `${formatted}${suffix}`;
-              },
-              onComplete: () => {
-                counterEl.textContent = `${targetStr}${suffix}`;
-              }
-            }, 0.3);
-          }
         });
 
-        // 5. Neural Lab Console: Mainframe Power-Up & Scan Aperture
-        const neuralConsole = document.querySelector('#neural-lab .aurora-beam');
-        if (neuralConsole) {
-          neuralConsole.dataset.handledReveal = 'true';
-          const beam = ensureLaserBeam(neuralConsole);
 
-          const tl = gsap.timeline({
-            scrollTrigger: {
-              trigger: neuralConsole,
-              start: 'top 84%',
-              once: true
-            },
-            onStart: () => {
-              neuralConsole.classList.add('revealed');
-            },
-            onComplete: () => {
-              gsap.set(neuralConsole, { clearProps: 'filter,willChange' });
-            }
-          });
-
-          gsap.set(neuralConsole, {
-            transformPerspective: 1200,
-            transformStyle: 'preserve-3d',
-            willChange: 'transform, opacity, filter'
-          });
-
-          tl.fromTo(neuralConsole,
-            {
-              opacity: 0,
-              y: 50,
-              rotationX: 11,
-              scale: 0.94,
-              filter: 'blur(8px)'
-            },
-            {
-              opacity: 1,
-              y: 0,
-              rotationX: 0,
-              scale: 1,
-              filter: 'blur(0px)',
-              duration: 0.95,
-              ease: 'power3.out'
-            }
-          );
-
-          if (beam) {
-            tl.fromTo(beam,
-              { scaleX: 0, opacity: 0 },
-              { scaleX: 1, opacity: 1, duration: 0.55, ease: 'power2.out' },
-              0.3
-            ).to(beam,
-              { opacity: 0, duration: 0.4, ease: 'power2.in' },
-              0.85
-            );
-          }
-
-          const consolePrompt = neuralConsole.querySelector('#scenario-prompt');
-          const scenarioBtns = neuralConsole.querySelectorAll('.scenario-btn');
-          if (scenarioBtns.length) {
-            tl.fromTo(scenarioBtns,
-              { opacity: 0, y: -6 },
-              { opacity: 1, y: 0, duration: 0.4, stagger: 0.08, ease: 'power2.out' },
-              0.4
-            );
-          }
-          if (consolePrompt) {
-            tl.fromTo(consolePrompt,
-              { opacity: 0, scale: 0.97 },
-              { opacity: 1, scale: 1, duration: 0.5, ease: 'power2.out' },
-              0.5
-            );
-          }
-        }
-
-        // 6. Philosophy Data Conduit Energy Pulse
+        // 5. Philosophy Data Conduit Energy Pulse
         const conduitTrack = document.getElementById('philosophy-conduit-track');
         const conduitPulse = document.getElementById('conduit-pulse-bead');
         const conduitNodes = document.querySelectorAll('#philosophy-conduit-track .conduit-node');
@@ -451,7 +356,7 @@ const {
           });
         }
 
-        // 7. Hero Visual Card: Page Load 3D Entrance
+        // 6. Hero Visual Card: Page Load 3D Entrance
         const heroVisualWrapper = document.querySelector('header ~ div [data-reveal], .md\\:col-span-5[data-reveal]');
         const heroVisualCard = document.getElementById('hero-telemetry-card');
         if (heroVisualWrapper && heroVisualCard) {
@@ -498,7 +403,7 @@ const {
           }
         }
 
-        // 8. Contact Collaboration Section
+        // 7. Contact Section
         const contactMain = document.querySelector('#contact [data-reveal]');
         if (contactMain) {
           contactMain.dataset.handledReveal = 'true';
@@ -574,7 +479,7 @@ const {
           }
         }
 
-        // 9. Universal Fallback for any other [data-reveal]
+        // 8. Universal Fallback for any other [data-reveal]
         document.querySelectorAll('[data-reveal]').forEach(el => {
           if (el.dataset.handledReveal) return;
 
@@ -802,7 +707,7 @@ const {
         });
       });
 
-      // B. Case Studies: 3D Kinetic Tilt, Specular Mouse Tracker & Rolling Counter
+      // B. Case Studies: 3D Kinetic Tilt & Specular Mouse Tracker
       document.querySelectorAll('.case-study-card').forEach(card => {
         gsap.set(card, { transformPerspective: 950, transformStyle: 'preserve-3d' });
 
@@ -810,14 +715,6 @@ const {
         const rotYTo = gsap.quickTo(card, 'rotationY', { duration: 0.35, ease: 'power2.out' });
         const yTo = gsap.quickTo(card, 'y', { duration: 0.35, ease: 'power2.out' });
 
-        const counterEl = card.querySelector('.impact-counter');
-        const targetStr = counterEl?.getAttribute('data-target-num') || '0';
-        const suffix = counterEl?.getAttribute('data-suffix') || '';
-        const targetVal = parseFloat(targetStr);
-        const isNegative = targetStr.startsWith('-');
-
-        let countObj = { val: 0 };
-        let counterTween;
         let isCardHovered = false;
 
         card.addEventListener('pointerenter', () => {
@@ -830,24 +727,7 @@ const {
           });
           yTo(-8);
 
-          // Rolling Metric Counter
-          if (counterEl) {
-            if (counterTween) counterTween.kill();
-            countObj.val = 0;
-            counterTween = gsap.to(countObj, {
-              val: targetVal,
-              duration: 0.65,
-              ease: 'power2.out',
-              onUpdate: () => {
-                let formatted = targetStr.includes('.') ? countObj.val.toFixed(1) : Math.round(countObj.val);
-                if (isNegative && formatted > 0) formatted = '-' + formatted;
-                counterEl.textContent = `${formatted}${suffix}`;
-              },
-              onComplete: () => {
-                counterEl.textContent = `${targetStr}${suffix}`;
-              }
-            });
-          }
+
         });
 
         card.addEventListener('pointermove', (e) => {
@@ -875,8 +755,6 @@ const {
 
         card.addEventListener('pointerleave', () => {
           isCardHovered = false;
-          if (counterTween) counterTween.kill();
-          if (counterEl) counterEl.textContent = `${targetStr}${suffix}`;
 
           // Elastic snap-back rebound physics
           gsap.to(card, {
@@ -1099,7 +977,7 @@ const {
         });
       });
 
-      // Hero Visual Card: Autonomous AI Neural Telemetry Core Engine
+      // Hero Visual Card: Interactive Telemetry Core Engine
       const heroCard = document.getElementById('hero-telemetry-card');
       if (heroCard) {
         // Ambient zero-gravity floating levitation
@@ -1114,16 +992,14 @@ const {
         const scanBeam = document.getElementById('hero-scan-beam');
         const items = heroCard.querySelectorAll('.telemetry-item');
         const orb = document.getElementById('hero-orb');
-        const latencyEl = document.getElementById('hero-latency-val');
-        const tokCounter = document.getElementById('hero-tok-counter');
-        const wavePath = document.getElementById('hero-neural-wave-path');
+        const wavePath = document.getElementById('hero-wave-path');
         const probeSonar = document.getElementById('hero-probe-sonar');
         const headerLayer = heroCard.querySelector('.hero-card-layer-header');
         const contentLayer = heroCard.querySelector('.hero-card-layer-content');
-        const agentStatus = document.getElementById('hero-agent-status');
+        const heroStatus = document.getElementById('hero-status');
         const pingBadge = document.getElementById('hero-ping-badge');
 
-        // 1. Live Mathematical Oscilloscope Waveform Synthesizer (60 FPS Harmonic Waves)
+        // 1. Live Mathematical Oscilloscope Waveform Synthesizer (Harmonic Waves)
         let waveT = 0;
         let waveAmp = 4;
         let targetWaveAmp = 4;
@@ -1150,19 +1026,8 @@ const {
         }
         gsap.ticker.add(renderOscilloscope);
 
-        // 2. Real-Time Telemetry Latency & Live Token Stream Fluctuator
-        let latencyInterval;
-        if (latencyEl) {
-          latencyInterval = setInterval(() => {
-            const randMs = 138 + Math.floor(Math.random() * 8);
-            latencyEl.textContent = randMs + 'ms';
-          }, 2400);
-        }
 
-        let tokInterval;
-        let baseTok = 48.2;
-
-        // 3. Multi-Layer 3D Gyroscopic Parallax Tracking
+        // 2. Multi-Layer 3D Gyroscopic Parallax Tracking
         gsap.set(heroCard, { transformPerspective: 1200, transformStyle: 'preserve-3d' });
         const cRotXTo = gsap.quickTo(heroCard, 'rotationX', { duration: 0.35, ease: 'power2.out' });
         const cRotYTo = gsap.quickTo(heroCard, 'rotationY', { duration: 0.35, ease: 'power2.out' });
@@ -1206,7 +1071,7 @@ const {
           }
         });
 
-        // Hover: Excite Neural Oscilloscope, Token Burst, and Specular Lift
+        // Hover: Excite Oscilloscope and Specular Lift
         heroCard.addEventListener('pointerenter', () => {
           isHovered = true;
           floatTween.pause();
@@ -1244,21 +1109,12 @@ const {
             );
           }
 
-          // Live High-Speed Token Stream Fluctuations
-          if (tokCounter) {
-            clearInterval(tokInterval);
-            tokInterval = setInterval(() => {
-              const spike = (baseTok + (Math.random() * 4.6 - 1.2)).toFixed(1);
-              tokCounter.textContent = `${spike}k tok/s`;
-            }, 120);
-          }
+
         });
 
         // Leave: Settle Back Smoothly to Peaceful Ambient Drift
         heroCard.addEventListener('pointerleave', () => {
           isHovered = false;
-          clearInterval(tokInterval);
-          if (tokCounter) tokCounter.textContent = '48.2k tok/s';
 
           // Calm Waveform Synthesizer
           targetWaveAmp = 4;
@@ -1297,7 +1153,7 @@ const {
           }
         });
 
-        // 4. Interactive Click: Diagnostic Probe Ping Wave
+        // 3. Interactive Click: Diagnostic Probe Ping Wave
         heroCard.addEventListener('click', (e) => {
           const rect = heroCard.getBoundingClientRect();
           const clickX = e.clientX - rect.left;
@@ -1322,35 +1178,26 @@ const {
           }
 
           // Temporary Accelerated Probe State
-          if (agentStatus) {
-            agentStatus.textContent = 'PROBING...';
-            agentStatus.classList.remove('text-emerald-400');
-            agentStatus.classList.add('text-sky-frost');
+          if (heroStatus) {
+            heroStatus.textContent = 'CHECKING...';
+            heroStatus.classList.remove('text-emerald-400');
+            heroStatus.classList.add('text-sky-frost');
           }
           if (pingBadge) {
-            pingBadge.textContent = '94ms [ACCEL]';
+            pingBadge.textContent = 'OK';
             pingBadge.classList.add('bg-sky-500/20', 'border-sky-400');
-          }
-          if (latencyEl) {
-            latencyEl.textContent = '94ms';
-            latencyEl.classList.remove('text-sky-frost');
-            latencyEl.classList.add('text-emerald-400');
           }
 
           // Reset back to active after probe completes
           setTimeout(() => {
-            if (agentStatus) {
-              agentStatus.textContent = 'Active';
-              agentStatus.classList.remove('text-sky-frost');
-              agentStatus.classList.add('text-emerald-400');
+            if (heroStatus) {
+              heroStatus.textContent = 'Active';
+              heroStatus.classList.remove('text-sky-frost');
+              heroStatus.classList.add('text-emerald-400');
             }
             if (pingBadge) {
-              pingBadge.textContent = 'LIVE PING';
+              pingBadge.textContent = 'ONLINE';
               pingBadge.classList.remove('bg-sky-500/20', 'border-sky-400');
-            }
-            if (latencyEl) {
-              latencyEl.classList.remove('text-emerald-400');
-              latencyEl.classList.add('text-sky-frost');
             }
           }, 1800);
         });
